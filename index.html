@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>O agraõ e a degradação do solo</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Degradação do Solo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="particles"></div>
+
+<header>
+    <h1>🌱 Degradação do Solo</h1>
+    <p>Clique nos cartões para descobrir!</p>
+</header>
+
+<section class="cards">
+
+    <div class="card" onclick="toggleCard(this)">
+        <h2>❓ Por que isso acontece?</h2>
+        <p>
+            Desmatamento, queimadas, monocultura e uso excessivo de produtos químicos.
+        </p>
+    </div>
+
+    <div class="card" onclick="toggleCard(this)">
+        <h2>⚠️ Quais são as consequências?</h2>
+        <p>
+            Perda de nutrientes, erosão, menos produção agrícola e contaminação da água.
+        </p>
+    </div>
+
+    <div class="card" onclick="toggleCard(this)">
+        <h2>✅ Existe solução?</h2>
+        <p>
+            Sim! Rotação de culturas, plantio direto, reflorestamento e preservação da vegetação.
+        </p>
+    </div>
+
+</section>
+
+<section class="quiz">
+
+    <h2>🎯 Quiz Rápido</h2>
+
+    <div class="progress">
+        <div id="bar"></div>
+    </div>
+
+    <div id="quiz-container">
+
+        <div class="question">
+            <h3>1. O desmatamento pode degradar o solo?</h3>
+
+            <button onclick="answer(this,true)">Sim</button>
+            <button onclick="answer(this,false)">Não</button>
+        </div>
+
+        <div class="question">
+            <h3>2. A degradação melhora a fertilidade do solo?</h3>
+
+            <button onclick="answer(this,false)">Sim</button>
+            <button onclick="answer(this,true)">Não</button>
+        </div>
+
+        <div class="question">
+            <h3>3. Rotação de culturas ajuda o solo?</h3>
+
+            <button onclick="answer(this,true)">Sim</button>
+            <button onclick="answer(this,false)">Não</button>
+        </div>
+
+    </div>
+
+    <h3 id="resultado"></h3>
+
+</section>
+
+<footer>
+    🌿 Cuidar do solo é cuidar do futuro.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
